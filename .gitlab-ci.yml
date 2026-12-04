@@ -50,7 +50,7 @@ variables:
   # makes an older one fail instead of downloading another toolchain. Release
   # binaries embed the standard library, so this Go is what users run.
   BASE_GO_VERSION: "1.2.0"
-  TF_VERSION_LATEST: "1.17.1"
+  TF_VERSION_LATEST: "1.17.3"
   # Vault: JWT role of the release jobs (terragrunt-live prd/security/
   # vault-jwt-auth). Its own variable, like COSIGN_VAULT_ROLE: the wbyc group
   # variable VAULT_AUTH_ROLE would override a YAML VAULT_AUTH_ROLE.
