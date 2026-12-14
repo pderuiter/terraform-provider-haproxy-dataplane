@@ -3,7 +3,7 @@ module github.com/pderuiter/terraform-provider-haproxy-dataplane
 go 1.26.0
 
 require (
-	github.com/getkin/kin-openapi v0.153.0
+	github.com/getkin/kin-openapi v0.154.0
 	github.com/hashicorp/terraform-plugin-framework v1.19.0
 	github.com/hashicorp/terraform-plugin-framework-validators v0.19.0
 )
